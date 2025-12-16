@@ -5,6 +5,7 @@
 ---
 
 ## 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=pankajEndee&show_icons=true&count_private=true)
 
 ![Pankaj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pankajEndee&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pankajEndee&layout=compact&theme=tokyonight)
